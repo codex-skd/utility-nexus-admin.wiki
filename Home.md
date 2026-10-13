@@ -69,3 +69,7 @@ that reason.
 - [Creative Tabs](Creative-Tabs) — the client-side feature.
 - [Commands and Config](Commands-and-Config) — the full `/una` tree and every option.
 - [Credits and License](Credits-and-License).
+
+---
+
+Utility Nexus Admin is by Stalking Dragons, released under the MIT License. Not affiliated with or endorsed by Mojang Studios or Microsoft.
