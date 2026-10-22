@@ -13,7 +13,7 @@ Issues: <https://github.com/codex-skd/utility-nexus-admin/issues>
 
 | Minecraft | Loader | Version | Java |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 1.2.0 | 21 |
+| 1.21.1 | NeoForge 21.1.259 | 1.2.1 | 21 |
 
 ## At a glance
 
