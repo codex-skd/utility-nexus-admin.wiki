@@ -1,6 +1,6 @@
 # Chunk Pregeneration
 
-> Applies to Utility Nexus Admin 1.2.0 for Minecraft 1.21.1 (NeoForge).
+> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.1 for Minecraft 26.1.2 (NeoForge).
 
 ## Why pregenerate at all
 

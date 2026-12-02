@@ -1,14 +1,14 @@
 # Getting Started
 
-> Applies to Utility Nexus Admin 1.2.0 for Minecraft 1.21.1 (NeoForge).
+> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.1 for Minecraft 26.1.2 (NeoForge).
 
 ## Requirements
 
 | | |
 | --- | --- |
-| Minecraft | 1.21.1 |
-| NeoForge | 21.1.249 |
-| Java | 21 |
+| Minecraft | 1.21.1 or 26.1.2 |
+| NeoForge | 21.1.259+ (1.21.1) or 26.1.2.78+ (26.1.2) |
+| Java | 21 (1.21.1) or 25 (26.1.2) |
 | **Required mods** | **none** |
 
 ## Install it

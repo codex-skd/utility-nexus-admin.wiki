@@ -1,6 +1,6 @@
 # Datapack Loading
 
-> Applies to Utility Nexus Admin 1.2.0 for Minecraft 1.21.1 (NeoForge).
+> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.1 for Minecraft 26.1.2 (NeoForge).
 
 ## What it does
 
@@ -44,7 +44,7 @@ look.
 ## Automatic metadata repair
 
 With `createMissingMetadata` on, a **folder** datapack missing its `pack.mcmeta` gets a default one
-generated, at **pack format 48**.
+generated, at **pack format 48** on 1.21.1, and with `min_format`/`max_format` set to the running game's data pack format (101 on 26.1.2) on 26.1.2.
 
 **ZIP packs without a `pack.mcmeta` cannot be repaired and are skipped.** That limit is real and worth
 knowing: a zip is binary and the mod will not rewrite inside it. If you need a zip to work, add the
