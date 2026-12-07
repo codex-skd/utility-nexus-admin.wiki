@@ -1,8 +1,8 @@
 # Utility Nexus Admin
 
-Server administration for NeoForge: global datapack loading, budgeted chunk pregeneration, and alphabetically sorted creative tabs.
+Server administration for NeoForge: global datapack loading, budgeted chunk pregeneration, alphabetically sorted creative tabs, and structure no-overlap.
 
-Three tools that are individually useful and individually toggleable. Two of them — datapack loading
+Four tools that are individually useful and individually toggleable. Two of them — datapack loading
 and chunk pregeneration — are things every modpack ends up reimplementing badly with command blocks or
 scheduled restarts.
 
@@ -26,7 +26,7 @@ Issues: <https://github.com/codex-skd/utility-nexus-admin/issues>
 | Permission level | **2** by default, configurable 0–4 |
 | Config | `config/utility_nexus/admin/config.toml` |
 
-## The three tools
+## The tools
 
 **Global datapack loading.** Every datapack in `<gameDir>/datapacks/` is injected into **every** world
 automatically, client and server alike. No per-world copying, no per-world enabling.
@@ -37,8 +37,12 @@ never takes the server below your MSPT target — and it yields when players are
 **Alphabetical creative tabs.** Client-side: sorts the creative inventory tabs by the name the player
 actually sees, in their own language and collation.
 
+**Structure no-overlap** (26.1.2). Structures from different mods stop generating on top of each other:
+a new structure is dropped if it would collide with one already generated. Protected and ignored lists are configurable.
+
 Full detail on each: [Datapack Loading](Datapack-Loading),
-[Chunk Pregeneration](Chunk-Pregeneration), [Creative Tabs](Creative-Tabs).
+[Chunk Pregeneration](Chunk-Pregeneration), [Creative Tabs](Creative-Tabs),
+[Structure No-Overlap](Structure-No-Overlap).
 
 ## What makes pregeneration safe
 
@@ -68,6 +72,7 @@ that reason.
 - [Datapack Loading](Datapack-Loading) — global injection, validation, metadata repair.
 - [Chunk Pregeneration](Chunk-Pregeneration) — every budget, and the schedule window.
 - [Creative Tabs](Creative-Tabs) — the client-side feature.
+- [Structure No-Overlap](Structure-No-Overlap) — keeps structures from different mods from overlapping.
 - [Commands and Config](Commands-and-Config) — the full `/una` tree and every option.
 - [Credits and License](Credits-and-License).
 

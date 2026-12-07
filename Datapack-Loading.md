@@ -1,6 +1,6 @@
 # Datapack Loading
 
-> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.1 for Minecraft 26.1.2 (NeoForge).
+> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.2 for Minecraft 26.1.2 (NeoForge).
 
 ## What it does
 

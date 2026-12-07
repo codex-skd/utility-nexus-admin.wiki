@@ -1,6 +1,6 @@
 # Commands and Config
 
-> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.1 for Minecraft 26.1.2 (NeoForge).
+> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.2 for Minecraft 26.1.2 (NeoForge).
 
 ## The command root
 
@@ -82,6 +82,18 @@ Drop to `DEBUG` when diagnosing why a datapack did not load — that is where th
 | `vanillaTabsFirst` | `true` |
 
 Client-side. See [Creative Tabs](Creative-Tabs).
+
+## `[structures.noOverlap]`
+
+| Option | Default | Range |
+| --- | --- | --- |
+| `enabled` | `true` | — |
+| `marginBlocks` | `16` | 0 – 64 |
+| `protectedStructures` | `minecraft:stronghold`, `minecraft:ancient_city`, `twilightforest:*` | list |
+| `ignoredStructures` | empty | list |
+| `logRejections` | `true` | — |
+
+Minecraft 26.1.2 only. See [Structure No-Overlap](Structure-No-Overlap).
 
 ## `[pregen]`
 

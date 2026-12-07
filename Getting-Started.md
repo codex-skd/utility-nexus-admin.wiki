@@ -1,6 +1,6 @@
 # Getting Started
 
-> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.1 for Minecraft 26.1.2 (NeoForge).
+> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.2 for Minecraft 26.1.2 (NeoForge).
 
 ## Requirements
 
@@ -45,7 +45,7 @@ public server means letting anyone load and unload datapacks. Leave it at 2 unle
 The level is applied **when the command tree is built** — at server start, or after a datapack reload.
 So changing it in the config requires a restart (or a datapack reload) to take effect.
 
-## The three tools
+## The tools
 
 Each is independent:
 
@@ -54,6 +54,7 @@ Each is independent:
 | [Global datapack loading](Datapack-Loading) | both | on |
 | [Chunk pregeneration](Chunk-Pregeneration) | server | configured, idle |
 | [Alphabetical creative tabs](Creative-Tabs) | client | on |
+| [Structure no-overlap](Structure-No-Overlap) (26.1.2) | server | on |
 
 Any of them can be turned off without affecting the others.
 
