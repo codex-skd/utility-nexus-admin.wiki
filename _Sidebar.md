@@ -5,5 +5,6 @@
 - [Chunk Pregeneration](Chunk-Pregeneration)
 - [Creative Tabs](Creative-Tabs)
 - [Structure No-Overlap](Structure-No-Overlap)
+- [Day-Night Cycle](Day-Night-Cycle)
 - [Commands and Config](Commands-and-Config)
 - [Credits and License](Credits-and-License)

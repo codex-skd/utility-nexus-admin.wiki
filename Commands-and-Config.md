@@ -1,6 +1,6 @@
 # Commands and Config
 
-> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.2 for Minecraft 26.1.2 (NeoForge).
+> Applies to Utility Nexus Admin 1.2.1 for Minecraft 1.21.1 and 0.0.0-beta.3 for Minecraft 26.1.2 (NeoForge).
 
 ## The command root
 
@@ -95,6 +95,20 @@ Client-side. See [Creative Tabs](Creative-Tabs).
 
 Minecraft 26.1.2 only. See [Structure No-Overlap](Structure-No-Overlap).
 
+## `[daycycle]`
+
+Server config (`utility_nexus/admin/pregen.toml`). Minecraft 26.1.2 only.
+
+| Option | Default | Range |
+| --- | --- | --- |
+| `enabled` | **`false`** | — |
+| `dayDurationSeconds` | `587` | 1 – 86400 |
+| `duskDurationSeconds` | `90` | 1 – 86400 |
+| `nightDurationSeconds` | `433` | 1 – 86400 |
+| `dawnDurationSeconds` | `90` | 1 – 86400 |
+
+See [Day-Night Cycle](Day-Night-Cycle).
+
 ## `[pregen]`
 
 The budgets that keep it invisible, then the cycle and the area:
@@ -143,4 +157,5 @@ Off by default. Higher burst budgets, for a window when the server should be emp
 | A datapack did not load | `[logging] level = DEBUG`, then check the WARN |
 | A folder datapack skipped | `pack.mcmeta` missing — `createMissingMetadata` fixes folders, **never zips** |
 | Tabs sorted but you want vanilla first | `vanillaTabsFirst` is already `true`; check the client has the mod |
+| Nights or days too long or short | `[daycycle]` durations, with `enabled = true` |
 | Command permission not applying | Restart, or reload datapacks — the tree is built at startup |

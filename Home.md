@@ -1,8 +1,8 @@
 # Utility Nexus Admin
 
-Server administration for NeoForge: global datapack loading, budgeted chunk pregeneration, alphabetically sorted creative tabs, and structure no-overlap.
+Server administration for NeoForge: global datapack loading, budgeted chunk pregeneration, alphabetically sorted creative tabs, structure no-overlap, and a phased day/night cycle.
 
-Four tools that are individually useful and individually toggleable. Two of them — datapack loading
+Five tools that are individually useful and individually toggleable. Two of them — datapack loading
 and chunk pregeneration — are things every modpack ends up reimplementing badly with command blocks or
 scheduled restarts.
 
@@ -13,7 +13,7 @@ Issues: <https://github.com/codex-skd/utility-nexus-admin/issues>
 
 | Minecraft | Loader | Version | Java |
 | --- | --- | --- | --- |
-| 26.1.2 | NeoForge 26.1.2.78 | 0.0.0-beta.1 | 25 |
+| 26.1.2 | NeoForge 26.1.2.78 | 0.0.0-beta.3 | 25 |
 | 1.21.1 | NeoForge 21.1.259 | 1.2.1 | 21 |
 
 ## At a glance
@@ -40,9 +40,12 @@ actually sees, in their own language and collation.
 **Structure no-overlap** (26.1.2). Structures from different mods stop generating on top of each other:
 a new structure is dropped if it would collide with one already generated. Protected and ignored lists are configurable.
 
+**Day-night cycle** (26.1.2). Set how long the day, dusk, night and dawn last, in real seconds, for the
+overworld. Off by default; the defaults are exactly vanilla's 20 minutes.
+
 Full detail on each: [Datapack Loading](Datapack-Loading),
 [Chunk Pregeneration](Chunk-Pregeneration), [Creative Tabs](Creative-Tabs),
-[Structure No-Overlap](Structure-No-Overlap).
+[Structure No-Overlap](Structure-No-Overlap), [Day-Night Cycle](Day-Night-Cycle).
 
 ## What makes pregeneration safe
 
@@ -73,6 +76,7 @@ that reason.
 - [Chunk Pregeneration](Chunk-Pregeneration) — every budget, and the schedule window.
 - [Creative Tabs](Creative-Tabs) — the client-side feature.
 - [Structure No-Overlap](Structure-No-Overlap) — keeps structures from different mods from overlapping.
+- [Day-Night Cycle](Day-Night-Cycle) — phase lengths in real seconds (26.1.2).
 - [Commands and Config](Commands-and-Config) — the full `/una` tree and every option.
 - [Credits and License](Credits-and-License).
 
