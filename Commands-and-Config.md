@@ -97,7 +97,7 @@ Minecraft 26.1.2 only. See [Structure No-Overlap](Structure-No-Overlap).
 
 ## `[daycycle]`
 
-Server config (`utility_nexus/admin/pregen.toml`). Minecraft 26.1.2 only.
+Common config (`config/utility_nexus/admin/config.toml`). Minecraft 26.1.2 only.
 
 | Option | Default | Range |
 | --- | --- | --- |

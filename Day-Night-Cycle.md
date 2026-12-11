@@ -27,7 +27,7 @@ Vanilla's day is a fixed 20 minutes, split roughly into 587 s of day, 90 s of du
 
 ## The options
 
-All under `[daycycle]` in the **server** config, `utility_nexus/admin/pregen.toml` (it lives in `<world>/serverconfig/`):
+All under `[daycycle]` in the **common** config, `config/utility_nexus/admin/config.toml` (not in `pregen.toml`; it also applies in singleplayer):
 
 | Option | Default | Range | What it does |
 | --- | --- | --- | --- |
